@@ -2,7 +2,7 @@
 
 Hey there, thanks for checking out Sudoswap Analytics. We’re a community project with no direct affiliation with the sudoswap core team. We’re really excited about where the protocol is going and want to make something useful for the community.
 
-Got any feedback, feature request or bug you’d like to report? Please DM us on twitter.
+Got any feedback, feature request or bug you’d like to report? Please DM us on [twitter at @sudoswapinfo](https://twitter.com/sudoswapinfo).
 
 ## How to Contribute
 
