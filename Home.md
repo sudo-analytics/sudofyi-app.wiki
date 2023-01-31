@@ -1,4 +1,4 @@
-## Home
+## About
 
 Hey there, thanks for checking out Sudoswap Analytics. We’re a community project with no direct affiliation with the sudoswap core team. We’re really excited about where the protocol is going and want to make something useful for the community.
 
